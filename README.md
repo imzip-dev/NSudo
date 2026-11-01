@@ -1,20 +1,23 @@
 # Nsudo
 
-### 1. 具体用法:
+### 这是本人搬运的Nsudo
 
-首先我们找到 `Nsudo.7z`。
+# 大家可以看一下原作者仓库！
 
-(1) 下载、解压，进文件夹你会看到 `Nsudo.bat`。
+[点击这里访问原作者 M2TeamArchived/NSudo](https://github.com/M2TeamArchived/NSudo)
 
-**⚠️ 请先看这里：**
+大家运行时一定要注意!
 
-因为 NSudo 需要极高的系统权限（甚至超过管理员），Windows Defender 或绝大多数杀毒软件会将其识别为风险工具（HackTool），导致“创建进程失败”。
+这种得到System以上的权限的工具会被杀毒软件标记为危险工具(Hack Tools),如有需要,请**将他加入白名单(参见下一章)**
 
-为了解决这个问题，**请不要直接关闭整个杀毒软件**。更安全的极客做法是：
-打开 Windows 安全中心 -> 病毒和威胁防护 -> 管理设置 -> 排除项 -> 添加或删除排除项 -> **将解压后的 NSudo 文件夹添加进去**。
+一定注意!
 
-处理完排除项后，右键 `Nsudo.bat` 或 `NSudo.exe`，选择**“以管理员身份运行”**。
+**别乱敲命令!!!!!!!!!!!!例如rd /s /q C:\\**
 
-## ⚠️ 慎重使用！
 
-高权限意味着高风险！请确保你清楚自己在运行什么程序。因为拥有 System 权限的程序可以修改系统底层文件，操作不当可能导致系统崩溃。请尽量不要用它去运行来源不明的 `.exe` 文件。
+
+## 如何加信任区?
+
+Windows Defender:https://cn.bing.com/search?q=windows+defender%E6%80%8E%E4%B9%88%E5%8A%A0%E5%85%A5%E4%BF%A1%E4%BB%BB%E5%8C%BA&PC=U316&FORM=CHROMN
+
+360:https://cn.bing.com/search?q=360%E6%80%8E%E4%B9%88%E5%8A%A0%E5%85%A5%E4%BF%A1%E4%BB%BB%E5%8C%BA&qs=n&form=QBRE&sp=-1&lq=0&pq=360%E6%80%8E%E4%B9%88%E5%8A%A0%E5%85%A5%E4%BF%A1%E4%BB%BB%E5%8C%BA&sc=7-10&sk=&cvid=CB634E1ECAAC4253A573A444E1233874
